@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/raw/
+data/processed/
+data/features/
+*.npy
+models/*.keras
+models/*.pkl
+outputs/
+*.log
+.DS_Store

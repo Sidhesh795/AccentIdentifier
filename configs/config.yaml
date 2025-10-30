@@ -1,0 +1,23 @@
+data:
+  raw_dir: "data\\raw"  # Windows path separator
+  processed_dir: "data\\processed"
+  features_dir: "data\\features"
+  clips_dir: "clips"
+
+audio:
+  sample_rate: 16000
+  duration: 5
+  n_mfcc: 40
+
+model:
+  type: neural_network
+  epochs: 10           # reduce epochs
+  batch_size: 64       # increase batch size if memory allows (try 32/64)
+  learning_rate: 0.01
+  test_size: 0.2
+  val_size: 0.1
+
+output:
+  models_dir: "models"
+  figures_dir: "outputs\\figures"
+  logs_dir: "outputs/logs"
